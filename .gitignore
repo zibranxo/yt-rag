@@ -1,0 +1,43 @@
+# reprompt .gitignore
+.claude
+*.claude
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode
+*.vscode
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Local env / secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node (if someone accidentally runs npm)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build artifacts
+dist/
+build/
+out/
+
+node_modules/
+.env
+__pycache__/
+*.log
+.DS_Store
